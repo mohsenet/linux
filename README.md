@@ -14,6 +14,7 @@
 - [network and internet troubleshooting](https://github.com/mohsenet/linux/tree/main/adventures/network_and_internet_troubleshooting)
 - [mount](https://github.com/mohsenet/linux/tree/main/adventures/mount)
 - [repair firefox](https://github.com/mohsenet/linux/tree/main/adventures/repair_firefox)
+- [ca-certificates](https://github.com/mohsenet/linux/tree/main/adventures/ca-certificates)
 - [Other](https://github.com/mohsenet/linux/tree/main/adventures/other)
 
 If you can find useful linux here, I will glad about that.
