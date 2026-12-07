@@ -18,3 +18,7 @@ This removes the user account, home directory and mail spool.
 sudo deluser --remove-home username
 ```
 
+Verify Deletion
+```bash
+id username
+```
