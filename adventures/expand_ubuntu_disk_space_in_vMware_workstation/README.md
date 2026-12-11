@@ -47,6 +47,12 @@ in the recovery menu select `root`
 
 in the terminal type following command:
 
+for `` partition: Standard ext4 partition
+```bash
+sudo apt install cloud-guest-utils
+sudo growpart /dev/sda 2
+```
+
 ```bash
 lsblk
 df -hT /
