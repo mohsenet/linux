@@ -34,11 +34,17 @@ df -h
 ### [2] Expand Disk capacity in VMWare
 
 `In VMWare:`
+
 `Ctl + d` -> `Hard Disk` -> `Expand ...` -> increase disk capacity
+
 in during Ubuntu loading, `press escape`.
+
 in the apear list select `Advance option for Ubuntu`
-in the next list select `recovery mode` 
+
+in the next list select `recovery mode`
+
 in the recovery menu select `root`
+
 in the terminal type following command:
 
 ```bash
