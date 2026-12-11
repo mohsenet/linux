@@ -31,7 +31,7 @@ df -h
 
 ---
 
-### [2] Expand Disk capacity in VMWare
+### [2] Expand Disk capacity in VMWare (Recommended)
 
 `In VMWare:`
 
