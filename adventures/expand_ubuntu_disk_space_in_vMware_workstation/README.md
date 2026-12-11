@@ -1,4 +1,4 @@
-### Expand Ubuntu Disk Space in VMware Workstation
+### [1] Expand Ubuntu Disk Space in VMware Workstation
 
 ```bash
 
@@ -27,4 +27,33 @@ sudo resize2fs /dev/sda3
 
 # Verify the Changes
 df -h
+```
+
+---
+
+### [2] Expand Disk capacity in VMWare
+
+`In VMWare:`
+`Ctl + d` -> `Hard Disk` -> `Expand ...` -> increase disk capacity
+in during Ubuntu loading, `press escape`.
+in the apear list select `Advance option for Ubuntu`
+in the next list select `recovery mode` 
+in the recovery menu select `root`
+in the terminal type following command:
+
+```bash
+lsblk
+df -hT /
+```
+
+Expand Ubuntu filesystem from 147 GB to 246 GB
+```bash
+mount -o remount,rw /
+resize2fs /dev/sda2
+df -hT /
+```
+
+```bash
+sync
+reboot
 ```
